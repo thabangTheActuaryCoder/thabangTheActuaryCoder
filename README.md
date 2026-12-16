@@ -1,13 +1,13 @@
 <!--
   GitHub profile README for @thabangTheActuaryCoder
-  Hero = colored ASCII portrait (portrait.png) + neofetch-style info panel.
+  Hero = Khalanga crest logo (khalanga-crest.png) + neofetch-style info panel.
   Keep the info inside <pre> so the columns stay aligned on GitHub.
 -->
 
 <table border="0">
 <tr>
-<td valign="top" width="340">
-<img src="portrait.png" width="320" alt="Thabang Baloyi"/>
+<td valign="middle" align="center" width="340">
+<img src="khalanga-crest.png" width="300" alt="Khalanga Crest — Thabang Baloyi"/>
 </td>
 <td valign="top">
 <pre>
