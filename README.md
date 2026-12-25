@@ -25,7 +25,7 @@ Cloud ........ AWS · Azure · Docker · GitHub Actions
 Lang.Real .... English · Xitsonga
 
 Field ........ Quantitative Finance · Deep Learning · Bayesian
-Certs ........ CFA Level I (in progress) · ASSA A112/A113
+Certs ........ CFA Level I (in progress) · ASSA A112/A113 (A111/A211/A214 exp. 2027)
 
 Hobbies ...... F1 (Ferrari) · Soccer · Running
 
@@ -60,6 +60,12 @@ GitHub ....... thabangTheActuaryCoder
 
 Quantitative and AI engineering professional with an MSc in Mathematical Statistics (distinction), backed by training in Statistics & Data Science, Actuarial Science, and quantitative finance. I work across statistical modelling, machine learning, quantitative finance, and data/AI engineering, combining rigorous quantitative analysis with end-to-end engineering.
 
+### Experience
+
+- **Data Scientist / AI Engineer**
+- **Quantitative Analyst**
+- **Lecturer / Researcher**
+
 ### Education
 
 - **PhD Mathematical Statistics** — University of Pretoria · *in progress*
@@ -91,7 +97,7 @@ Quantitative and AI engineering professional with an MSc in Mathematical Statist
 
 ### Certifications &amp; Recognition
 
-`CFA Level I (in progress)` · `ASSA exemptions A112 / A113` 
+`CFA Level I (in progress)` · `ASSA exemptions A112 / A113` · `ASSA A111 / A211 / A214 (expected exemptions, 2027)`
 
 ---
 
