@@ -12,7 +12,7 @@
 <td valign="top">
 <pre>
 thabang@github
-------------------------------------------
+----------------------------------------------------------------
 OS ........... macOS · Linux
 Studied ...... MSc Mathematical Statistics · UFS (Distinction)
 PhD .......... Mathematical Statistics · UP (in progress)
@@ -25,7 +25,9 @@ Cloud ........ AWS · Azure · Docker · GitHub Actions
 Lang.Real .... English · Xitsonga
 
 Field ........ Quantitative Finance · Deep Learning · Bayesian
-Certs ........ CFA Level I (in progress) · ASSA A112/A113 (A111/A211/A214 exp. 2027)
+Certs ........ CFA Level I (in progress)
+ASSA.Exempt .. A112 · A113
+ASSA.2027 .... A111 · A211 · A214 (expected)
 
 Hobbies ...... F1 (Ferrari) · Soccer · Running
 
