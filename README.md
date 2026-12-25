@@ -97,7 +97,14 @@ Quantitative and AI engineering professional with an MSc in Mathematical Statist
 
 ### Certifications &amp; Recognition
 
-`CFA Level I (in progress)` · `ASSA exemptions A112 / A113` · `ASSA A111 / A211 / A214 (expected exemptions, 2027)`
+- **CFA Level I** — *in progress*
+- **ASSA Exemptions**
+  - A112
+  - A113
+- **ASSA Expected Exemptions (2027)**
+  - A111
+  - A211
+  - A214
 
 ---
 
